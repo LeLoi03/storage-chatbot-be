@@ -122,6 +122,8 @@ export class GetStorageRecommendationHandler implements IFunctionHandler {
                     // Generate the summary for the successful packing plan.
                     modelResponseContent = generateLLMSummaryFromCalculation(resultData);
 
+                    console.log(modelResponseContent);
+
                     const recommended_subscription = resultData.recommended_subscription;
                     const best_plan: IPackingPlan = resultData.possible_plans[0]; // We now know this exists.
 

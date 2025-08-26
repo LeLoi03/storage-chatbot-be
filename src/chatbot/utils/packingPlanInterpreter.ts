@@ -93,8 +93,8 @@ export function generateLLMSummaryFromCalculation(result: ICalculationResult): s
 
     summary += packingSteps.join('\n');
     
-    // --- Part 3: General Advice ---
-    summary += "\n\n**Pro Storage Tips:**\n- Remember to wrap fragile items like TVs and mirrors in protective blankets or bubble wrap before placing them in the unit.\n- For tall or unstable items, we recommend using bungee cords or straps to secure them to the wall or other sturdy items for extra safety.";
+    // // --- Part 3: General Advice ---
+    // summary += "\n\n**Pro Storage Tips:**\n- Remember to wrap fragile items like TVs and mirrors in protective blankets or bubble wrap before placing them in the unit.\n- For tall or unstable items, we recommend using bungee cords or straps to secure them to the wall or other sturdy items for extra safety.";
 
     return summary;
 }

@@ -14,7 +14,7 @@ import { File as NodeFile } from 'node:buffer';
 
 const MAX_FILE_SIZE_MB = 50;
 const MAX_FILE_SIZE_BYTES = MAX_FILE_SIZE_MB * 1024 * 1024;
-
+const MAX_TOTAL_FILES = 12;
 interface UploadedFileResponse {
     name: string;           // Tên file gốc từ client (file.originalname)
     uri: string | undefined;            // URI từ Google File API (quan trọng nhất)
@@ -169,4 +169,4 @@ export class ChatController {
 export const filesUploadMiddleware = multer({
     storage: multer.memoryStorage(),
     limits: { fileSize: MAX_FILE_SIZE_BYTES }
-}).array('files', 5);
+}).array('files', MAX_TOTAL_FILES);
